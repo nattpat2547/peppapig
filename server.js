@@ -5,5 +5,9 @@ const app = express();
 app.get('/', (req, res) => {
   res.send('Hello Git Workshop!');
 });
+app.post('/login', (req, res) => {
+    res.send('Login Success');
+});
+
 
 app.listen(3000, () => console.log('Run!'));
